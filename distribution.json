@@ -6,7 +6,7 @@
       "name": "YayCraft",
       "description": "",
       "icon": "",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "address": "mc.yaycraft.net",
       "minecraftVersion": "1.21.11",
       "mainServer": true,
@@ -105,36 +105,6 @@
           ]
         },
         {
-          "id": "modrinth:entity-model-features:3.3.10-fabric-1.21.11@jar",
-          "name": "[EMF] Entity Model Features",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 668588,
-            "MD5": "6a502c5e737017f168ad1d0df0b69234",
-            "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/QI38ocrh/entity_model_features-3.3.10-1.21.11-fabric.jar"
-          }
-        },
-        {
-          "id": "modrinth:entitytexturefeatures:7.2.5-fabric-1.21.11@jar",
-          "name": "[ETF] Entity Texture Features",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 803242,
-            "MD5": "45b673a3eb225f06aba77fb39c4e03e3",
-            "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/DAS0MzNS/entity_texture_features-7.2.5-1.21.11-fabric.jar"
-          }
-        },
-        {
-          "id": "modrinth:3dskinlayers:1.11.3@jar",
-          "name": "3D Skin Layers",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1912000,
-            "MD5": "003d62f96c5c3aec0b9e018107a941b9",
-            "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/TpZj1P0j/skinlayers3d-fabric-1.11.3-mc1.21.11.jar"
-          }
-        },
-        {
           "id": "modrinth:appleskin:3.0.8+mc1.21.11@jar",
           "name": "AppleSkin",
           "type": "FabricMod",
@@ -170,7 +140,8 @@
             "size": 1148427,
             "MD5": "9de770889c2b19445f57f881e4f7d6f8",
             "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar"
-          }
+          },
+          "hidden": true
         },
         {
           "id": "modrinth:dynamic-fps:3.11.6@jar",
@@ -184,17 +155,19 @@
           "required": {
             "value": false,
             "def": true
-          }
+          },
+          "hidden": true
         },
         {
-          "id": "modrinth:entityculling:1.11.2@jar",
+          "id": "modrinth:entityculling:1.12.2@jar",
           "name": "Entity Culling",
           "type": "FabricMod",
           "artifact": {
-            "size": 1528856,
-            "MD5": "625c5e48fb0831dd9b84e99b7664864a",
-            "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/CFBkR8Vm/entityculling-fabric-1.11.2-mc1.21.11.jar"
-          }
+            "size": 1543912,
+            "MD5": "84030ede5136056e6f5e8a0c0247e101",
+            "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/bTu42fvx/entityculling-fabric-1.12.2-mc1.21.11.jar"
+          },
+          "hidden": true
         },
         {
           "id": "modrinth:fabric-api:0.141.6+1.21.11@jar",
@@ -204,7 +177,8 @@
             "size": 2426039,
             "MD5": "d16a96ba9b0797054a012cfb1f5fd6a8",
             "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar"
-          }
+          },
+          "hidden": true
         },
         {
           "id": "modrinth:ferrite-core:8.2.0-fabric@jar",
@@ -214,51 +188,19 @@
             "size": 80138,
             "MD5": "3b5c6f5fe571ce945303fc37d5f4c15c",
             "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar"
-          }
+          },
+          "hidden": true
         },
         {
-          "id": "modrinth:geckolib:5.4.5@jar",
+          "id": "modrinth:geckolib:5.4.6@jar",
           "name": "Geckolib",
           "type": "FabricMod",
           "artifact": {
-            "size": 822664,
-            "MD5": "f5d519b3cf61bd4cc04f19c9e05c0f7d",
-            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/G1BvHQDL/geckolib-fabric-1.21.11-5.4.5.jar"
-          }
-        },
-        {
-          "id": "modrinth:immediatelyfast:1.14.3+1.21.11-fabric@jar",
-          "name": "ImmediatelyFast",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 302709,
-            "MD5": "ab71dca7ff5846458ff0dfadd4dcb873",
-            "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/4EwhsTu7/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar"
-          }
-        },
-        {
-          "id": "modrinth:iris:1.10.8+1.21.11-fabric@jar",
-          "name": "Iris Shaders",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2807718,
-            "MD5": "ecb9537a4d3ad512c602b36e32399baa",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar"
-          }
-        },
-        {
-          "id": "modrinth:just-zoom:3.0.1-1.21.11-fabric@jar",
-          "name": "Just Zoom",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 330052,
-            "MD5": "15dc65b11a7834f816b910af5cdb2dd7",
-            "url": "https://cdn.modrinth.com/data/iAiqcykM/versions/whp2T4zJ/justzoom_fabric_3.0.1_MC_1.21.11.jar"
+            "size": 821698,
+            "MD5": "fb7aabb47cbcd18ef7683856dcdecb5a",
+            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/OUCukQHN/geckolib-fabric-1.21.11-5.4.6.jar"
           },
-          "required": {
-            "value": false,
-            "def": true
-          }
+          "hidden": true
         },
         {
           "id": "modrinth:konkrete:1.9.18-1.21.11-fabric@jar",
@@ -268,7 +210,8 @@
             "size": 771623,
             "MD5": "13a0bbba48a016a3ca7ac55ac1612027",
             "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/6ypTGwlP/konkrete_fabric_1.9.18_MC_1.21.11.jar"
-          }
+          },
+          "hidden": true
         },
         {
           "id": "modrinth:modmenu:17.0.1@jar",
@@ -278,17 +221,19 @@
             "size": 960882,
             "MD5": "83193b9ef9bcb677f5c7ed57da75b3cf",
             "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/cLkYaVuL/modmenu-17.0.1.jar"
-          }
+          },
+          "hidden": true
         },
         {
-          "id": "modrinth:reeses-sodium-options:mc1.21.11-2.2.4+fabric@jar",
-          "name": "Reese's Sodium Options",
+          "id": "yerel:optifabric_reforged:2.2.16+mc1.21.11@jar",
+          "name": "OptiFabric Reforged",
           "type": "FabricMod",
           "artifact": {
-            "size": 258250,
-            "MD5": "7fd812b1c4643dd724e4ea1e481aef28",
-            "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/ffpCc8nY/reeses-sodium-options-fabric-2.2.4%2Bmc1.21.11.jar"
-          }
+            "size": 937637,
+            "MD5": "b736868bed85dda5d0bb9857c2742676",
+            "url": "https://launcher.yaycraft.net/mods/OptiFabric-2.2.16%2Bmc1.21.11.jar"
+          },
+          "hidden": true
         },
         {
           "id": "modrinth:simple-voice-chat:fabric-1.21.11-2.6.22@jar",
@@ -305,26 +250,6 @@
           }
         },
         {
-          "id": "modrinth:sodium:mc1.21.11-0.8.14-fabric@jar",
-          "name": "Sodium",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1909150,
-            "MD5": "f2422b7d7a0635b6594a661717965fb3",
-            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar"
-          }
-        },
-        {
-          "id": "modrinth:sodium-extra:mc1.21.11-0.9.4+fabric@jar",
-          "name": "Sodium Extra",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 471588,
-            "MD5": "9391c41048b082b0cdebfd7777d23e02",
-            "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/oqoegXMw/sodium-extra-fabric-0.9.4%2Bmc1.21.11.jar"
-          }
-        },
-        {
           "id": "modrinth:placeholder-api:2.8.2+1.21.10@jar",
           "name": "Text Placeholder API",
           "type": "FabricMod",
@@ -332,7 +257,8 @@
             "size": 268662,
             "MD5": "392f27ec00dd71b8b4a9819f9449e856",
             "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/qxjzQ9xY/placeholder-api-2.8.2%2B1.21.10.jar"
-          }
+          },
+          "hidden": true
         },
         {
           "id": "modrinth:yacl:3.8.2+1.21.11-fabric@jar",
@@ -342,17 +268,29 @@
             "size": 1126948,
             "MD5": "0de1337147953ff71854bfd4ce874629",
             "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/pHWDw3Vc/yet_another_config_lib_v3-3.8.2%2B1.21.11-fabric.jar"
-          }
+          },
+          "hidden": true
         },
         {
-          "id": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
+          "id": "shaderpacks/ComplementaryReimagined_r5.10.zip",
           "name": "Complementary Shaders - Reimagined",
           "type": "File",
           "artifact": {
-            "size": 553397,
-            "MD5": "54cd249cd1e95a4e19f0ea2cb4369e71",
-            "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
-            "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip"
+            "size": 567387,
+            "MD5": "e2144455213b7755319282f7481696a3",
+            "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip",
+            "path": "shaderpacks/ComplementaryReimagined_r5.10.zip"
+          }
+        },
+        {
+          "id": "mods/OptiFine_1.21.11_HD_U_J9 (1).jar",
+          "name": "OptiFine_1.21.11_HD_U_J9 (1).jar",
+          "type": "File",
+          "artifact": {
+            "size": 8045116,
+            "url": "https://launcher.yaycraft.net/files/mods/OptiFine_1.21.11_HD_U_J9%20(1).jar",
+            "path": "mods/OptiFine_1.21.11_HD_U_J9 (1).jar",
+            "MD5": "a1ce0d17ef1fc016582a82234cccf2f1"
           }
         }
       ]
