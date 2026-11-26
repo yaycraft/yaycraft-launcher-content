@@ -5,7 +5,7 @@
     "description": "YayCraft Minecraft sunucusu",
     "icon": "",
     "address": "mc.yaycraft.net",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   "fabric": {
     "minecraft": "1.21.11",
@@ -129,7 +129,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "LQ3K71Q1",
@@ -151,7 +151,7 @@
       },
       "mode": "on",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "NNAgCjsB",
@@ -173,7 +173,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "P7dR8mSH",
@@ -193,7 +193,7 @@
       },
       "mode": "required",
       "auto": true,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "uXXizFIs",
@@ -213,7 +213,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "8BmcQJ2H",
@@ -233,7 +233,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "J81TRJWm",
@@ -255,7 +255,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "mOgUt4GM",
@@ -278,7 +278,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "yerel:optifabric_reforged",
@@ -297,7 +297,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "9eGKb6K1",
@@ -336,7 +336,7 @@
       },
       "mode": "required",
       "auto": true,
-      "hidden": true
+      "hidden": false
     },
     {
       "key": "1eAoo2KR",
@@ -358,7 +358,7 @@
       },
       "mode": "required",
       "auto": false,
-      "hidden": true
+      "hidden": false
     }
   ],
   "packs": [

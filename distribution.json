@@ -6,7 +6,7 @@
       "name": "YayCraft",
       "description": "",
       "icon": "",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "address": "mc.yaycraft.net",
       "minecraftVersion": "1.21.11",
       "mainServer": true,
@@ -140,8 +140,7 @@
             "size": 1148427,
             "MD5": "9de770889c2b19445f57f881e4f7d6f8",
             "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:dynamic-fps:3.11.6@jar",
@@ -155,8 +154,7 @@
           "required": {
             "value": false,
             "def": true
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:entityculling:1.12.2@jar",
@@ -166,8 +164,7 @@
             "size": 1543912,
             "MD5": "84030ede5136056e6f5e8a0c0247e101",
             "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/bTu42fvx/entityculling-fabric-1.12.2-mc1.21.11.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:fabric-api:0.141.6+1.21.11@jar",
@@ -177,8 +174,7 @@
             "size": 2426039,
             "MD5": "d16a96ba9b0797054a012cfb1f5fd6a8",
             "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:ferrite-core:8.2.0-fabric@jar",
@@ -188,8 +184,7 @@
             "size": 80138,
             "MD5": "3b5c6f5fe571ce945303fc37d5f4c15c",
             "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:geckolib:5.4.6@jar",
@@ -199,8 +194,7 @@
             "size": 821698,
             "MD5": "fb7aabb47cbcd18ef7683856dcdecb5a",
             "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/OUCukQHN/geckolib-fabric-1.21.11-5.4.6.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:konkrete:1.9.18-1.21.11-fabric@jar",
@@ -210,8 +204,7 @@
             "size": 771623,
             "MD5": "13a0bbba48a016a3ca7ac55ac1612027",
             "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/6ypTGwlP/konkrete_fabric_1.9.18_MC_1.21.11.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:modmenu:17.0.1@jar",
@@ -221,8 +214,7 @@
             "size": 960882,
             "MD5": "83193b9ef9bcb677f5c7ed57da75b3cf",
             "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/cLkYaVuL/modmenu-17.0.1.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "yerel:optifabric_reforged:2.2.16+mc1.21.11@jar",
@@ -232,8 +224,7 @@
             "size": 937637,
             "MD5": "b736868bed85dda5d0bb9857c2742676",
             "url": "https://launcher.yaycraft.net/mods/OptiFabric-2.2.16%2Bmc1.21.11.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:simple-voice-chat:fabric-1.21.11-2.6.22@jar",
@@ -257,8 +248,7 @@
             "size": 268662,
             "MD5": "392f27ec00dd71b8b4a9819f9449e856",
             "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/qxjzQ9xY/placeholder-api-2.8.2%2B1.21.10.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "modrinth:yacl:3.8.2+1.21.11-fabric@jar",
@@ -268,8 +258,7 @@
             "size": 1126948,
             "MD5": "0de1337147953ff71854bfd4ce874629",
             "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/pHWDw3Vc/yet_another_config_lib_v3-3.8.2%2B1.21.11-fabric.jar"
-          },
-          "hidden": true
+          }
         },
         {
           "id": "shaderpacks/ComplementaryReimagined_r5.10.zip",
